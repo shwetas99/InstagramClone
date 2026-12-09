@@ -26,6 +26,7 @@ export default function Login(props) {
                     onChangeText={(password) => setPassword(password)}
                 />
 
+                {/* View wrapper supplies vertical padding since React Native Button does not accept a style prop */}
                 <View style={form.button}>
                     <Button
                         onPress={() => onSignUp()}
