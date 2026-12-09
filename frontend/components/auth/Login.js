@@ -29,7 +29,7 @@ export default function Login(props) {
                 <Button
                     style={form.button}
                     onPress={() => onSignUp()}
-                    title="Sign In"
+                    title="Log in"
                 />
             </View>
 
