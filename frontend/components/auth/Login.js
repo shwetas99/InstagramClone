@@ -26,11 +26,12 @@ export default function Login(props) {
                     onChangeText={(password) => setPassword(password)}
                 />
 
-                <Button
-                    style={form.button}
-                    onPress={() => onSignUp()}
-                    title="Log in"
-                />
+                <View style={form.button}>
+                    <Button
+                        onPress={() => onSignUp()}
+                        title="Log in"
+                    />
+                </View>
             </View>
 
 
