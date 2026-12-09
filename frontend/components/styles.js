@@ -214,6 +214,9 @@ const form = StyleSheet.create({
         borderWidth: 1,
         borderRadius: 8
     },
+    button: {
+        paddingVertical: 12
+    },
     bottomButton: {
         alignContent: 'center',
         borderTopColor: 'gray',
